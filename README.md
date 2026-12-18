@@ -7,6 +7,14 @@
 <p align="center"><strong>Your stories. Your models. Your computer.</strong></p>
 
 <p align="center">
+  <a href="../../releases"><img src="https://img.shields.io/badge/Release-0.13.0--rc.4-orange?style=for-the-badge" alt="Release 0.13.0-rc.4" /></a>
+  <a href="#system-requirements"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge" alt="Windows 10 and 11 x64" /></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-Freeware-2EA44F?style=for-the-badge" alt="Proprietary freeware license" /></a>
+  <a href="#privacy"><img src="https://img.shields.io/badge/AI-Local--first-8B5CF6?style=for-the-badge" alt="Local-first AI" /></a>
+  <a href="https://tauri.app/"><img src="https://img.shields.io/badge/Built%20with-Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" alt="Built with Tauri" /></a>
+</p>
+
+<p align="center">
   A local-first AI-powered novel-writing environment for Windows, built around the Pi agent harness.
 </p>
 
@@ -19,7 +27,7 @@
 
 ## Download
 
-Release files are published on the [GitHub Releases page](../../releases/latest).
+Release files are published on the [GitHub Releases page](../../releases).
 
 | File | Description |
 | --- | --- |
