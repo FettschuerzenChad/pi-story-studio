@@ -9,6 +9,11 @@ AI authoring uses an **installed Pi agent runtime** and **your own local model**
 speech recognition (Whisper) and speech synthesis (CosyVoice 2) are **disabled by default** and
 are not required for any core feature.
 
+Pi Story Studio is proprietary freeware, available free of charge for personal and commercial use. The application is distributed in binary form. See LICENSE.txt and THIRD_PARTY_NOTICES.md for details.
+
+The original application is proprietary and not open-source software; third-party components
+remain under their own licences.
+
 ---
 
 ## 1. Installation
@@ -356,3 +361,11 @@ manifest listing every file, size, SHA-256 and category.
   user permissions like any other desktop program.
 
 See `TROUBLESHOOTING.md` for help with common problems.
+
+## License
+
+Pi Story Studio is proprietary freeware, available free of charge for personal and commercial use. The application is distributed in binary form. See LICENSE.txt and THIRD_PARTY_NOTICES.md for details.
+
+The Pi Story Studio application is licensed under the Pi Story Studio Freeware License —
+Version 1.0 (`LICENSE.txt`). Third-party components remain under their own licences as listed
+in `THIRD_PARTY_NOTICES.md`.

@@ -118,6 +118,14 @@ project folders.
   boundaries.
 - Full procedure: see `STARTUP_RECOVERY.md` and `TROUBLESHOOTING.md`.
 
+## License
+
+Pi Story Studio is proprietary freeware, available free of charge for personal and commercial use. The application is distributed in binary form. See LICENSE.txt and THIRD_PARTY_NOTICES.md for details.
+
+The application is not open-source software. The original application is governed by the Pi Story
+Studio Freeware License — Version 1.0 (`LICENSE.txt`); bundled and separately installed
+third-party components remain under their own licences (`THIRD_PARTY_NOTICES.md`).
+
 ## Security properties
 
 - Local-only application: no cloud services, accounts or telemetry are built in.

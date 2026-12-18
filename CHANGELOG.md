@@ -1,9 +1,17 @@
 # Changelog
 
+## 0.13.0-rc.4 — Generation limits, partial-draft recovery and provider diagnostics
+
+- Revised role output defaults (Planner 2048, Writer 4096, Critic 2048, Editor 4096, Continuity Reviewer 2048, Memory Summarizer 2048), coherent provider ceilings and workflow budget.
+- Configurable role generation limits in Model Management and workflow overrides with presets, effective-limit display and Reset to Defaults.
+- Scene length compatibility preflight with conservative language-aware estimate and explicit author choice.
+- Graceful Writer output-limit handling with preserved partial draft, explicit continuation without duplication, retry with increased limit and explicit partial proposal submission.
+- Neutral non-reasoning provider diagnostics and deduplicated, human-readable error presentation.
+
 All notable public changes to Pi Story Studio. Dates are UTC. Pi Story Studio is pre-release
 software; release candidates retain a `-rc.N` suffix.
 
-## 0.13.0-rc.3 — 2026-12-18
+## 0.13.0-rc.4 — 2026-12-18
 
 ### Changed
 
@@ -20,6 +28,14 @@ software; release candidates retain a `-rc.N` suffix.
   sandbox-disabling flag is used.
 - Version metadata synchronised across the executable, installer, portable archive, Tauri
   configuration, About dialog and documentation.
+- Licensing: Pi Story Studio is distributed as proprietary, closed-source freeware under the
+  Pi Story Studio Freeware License — Version 1.0 (`LICENSE.txt`), included in the repository,
+  Windows installer, installed application directory and portable archive. The installer
+  displays the license before installation. `THIRD_PARTY_NOTICES.md` now includes full upstream
+  licence texts and component copyright notices, including MPL-2.0 source-availability
+  information.
+- Public documentation and screenshots updated for the English demonstration project
+  *The Glass Harbor*.
 
 ### Known issues
 
@@ -28,7 +44,8 @@ software; release candidates retain a `-rc.N` suffix.
   host states even with GPU acceleration disabled; automated startup verification of the
   sandbox-preserving configuration was not completed.
 - DOCX/PDF visual rendering and the missing-WebView2 bootstrap download path remain unverified.
-- A licence for the original application has not yet been selected.
+- The license text is prepared for owner approval; the copyright holder designation should be
+  confirmed by the owner before public distribution.
 
 ## 0.13.0-rc.2 — 2026-12-18
 
@@ -52,7 +69,7 @@ software; release candidates retain a `-rc.N` suffix.
 
 - `0.13.0-rc.2` compatibility rendering disabled the GPU sandbox. That configuration is a
   security-boundary reduction and is replaced by the sandbox-preserving configuration in
-  `0.13.0-rc.3`.
+  `0.13.0-rc.4`.
 
 ## 0.13.0-rc.1 — 2026-12-17
 

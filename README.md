@@ -12,10 +12,10 @@
 
 ![Pi Story Studio manuscript editor](screenshots/manuscript-dark.png)
 
-> **Release status: pre-release (`0.13.0-rc.3`).** This is a release candidate for Windows 10/11
-> x64, distributed as unsigned binaries. It is not yet a stable 1.0 release. Source code is not
-> currently published; this repository distributes release binaries, documentation and release
-> notes. See [Known limitations](#known-limitations) and [License](#license).
+> **Release status: pre-release (`0.13.0-rc.4`).** This is a release candidate for Windows 10/11
+> x64, distributed as unsigned binaries. It is not yet a stable 1.0 release. Pi Story Studio is proprietary freeware, available free of charge for personal and commercial use. The application is distributed in binary form. See LICENSE.txt and THIRD_PARTY_NOTICES.md for details.
+> Source code is not published; this repository distributes release binaries, documentation and
+> release notes. See [Known limitations](#known-limitations) and [License](#license).
 
 ## Download
 
@@ -23,15 +23,18 @@ Release files are published on the [GitHub Releases page](../../releases/latest)
 
 | File | Description |
 | --- | --- |
-| `Pi_Story_Studio_0.13.0-rc.3_x64_Setup.exe` | Windows x64 per-user installer (no administrator rights required) |
-| `Pi_Story_Studio_0.13.0-rc.3_x64_Portable.zip` | Portable archive: executable plus documentation, no installation |
+| `Pi_Story_Studio_0.13.0-rc.4_x64_Setup.exe` | Windows x64 per-user installer (no administrator rights required) |
+| `Pi_Story_Studio_0.13.0-rc.4_x64_Portable.zip` | Portable archive: executable plus documentation, no installation |
 | `SHA256SUMS.txt` | SHA-256 checksums for the release files |
+
+The installer and portable archive include `LICENSE.txt` and `THIRD_PARTY_NOTICES.md`. The
+installer displays the Pi Story Studio Freeware License for review before installation.
 
 After downloading, verify the checksum before running anything (Windows PowerShell):
 
 ```powershell
-Get-FileHash -Algorithm SHA256 ".\Pi_Story_Studio_0.13.0-rc.3_x64_Setup.exe"
-Get-FileHash -Algorithm SHA256 ".\Pi_Story_Studio_0.13.0-rc.3_x64_Portable.zip"
+Get-FileHash -Algorithm SHA256 ".\Pi_Story_Studio_0.13.0-rc.4_x64_Setup.exe"
+Get-FileHash -Algorithm SHA256 ".\Pi_Story_Studio_0.13.0-rc.4_x64_Portable.zip"
 ```
 
 Compare the output with the matching line in `SHA256SUMS.txt`.
@@ -94,9 +97,10 @@ More detail: [Installation Guide](docs/INSTALLATION.md) · [User Guide](docs/USE
 
 ## Screenshots
 
-All screenshots were captured from the built `0.13.0-rc.3` Windows application using a sample
-project created for documentation. They are not real inference results and contain no personal
-data.
+All screenshots were captured at 1920 × 1080 from the built `0.13.0-rc.4` Windows application
+using the same original English demonstration project, *The Glass Harbor*. They are not real
+inference results and contain no personal data. The demonstration project is not bundled with
+the installer or portable archive.
 
 | Manuscript (dark) | Manuscript (light) |
 | --- | --- |
@@ -106,17 +110,17 @@ data.
 | --- | --- |
 | ![Writing Studio](screenshots/writing-studio-dark.png) | ![Novel Production](screenshots/novel-production-dark.png) |
 
-| Story Bible | Plot Outline |
+| Proposals | Story Bible |
 | --- | --- |
-| ![Story Bible](screenshots/story-bible-dark.png) | ![Plot Outline](screenshots/plot-outline-dark.png) |
+| ![Proposals](screenshots/proposals-dark.png) | ![Story Bible](screenshots/story-bible-dark.png) |
 
-| Continuity | Export |
+| Plot Outline | Continuity |
 | --- | --- |
-| ![Continuity](screenshots/continuity-dark.png) | ![Export](screenshots/export-dark.png) |
+| ![Plot Outline](screenshots/plot-outline-dark.png) | ![Continuity](screenshots/continuity-dark.png) |
 
-**Voice & Audio settings (both features disabled by default):**
-
-![Voice and Audio settings](screenshots/voice-audio-disabled-dark.png)
+| Export | Voice & Audio settings (both features disabled by default) |
+| --- | --- |
+| ![Export](screenshots/export-dark.png) | ![Voice and Audio settings](screenshots/voice-audio-disabled-dark.png) |
 
 ## System requirements
 
@@ -207,7 +211,7 @@ Pi Story Studio is local-first:
 
 ## Known limitations
 
-- **Pre-release software.** This is release candidate `0.13.0-rc.3`. Behaviour, project formats
+- **Pre-release software.** This is release candidate `0.13.0-rc.4`. Behaviour, project formats
   and interface details may still change before a stable release.
 - **WebView2 rendering compatibility.** Pi Story Studio renders its interface with Microsoft Edge
   WebView2. On some combinations of Windows update state, graphics driver, antivirus and WebView2
@@ -246,8 +250,8 @@ Pi Story Studio is local-first:
 
 ## Acknowledgements
 
-Pi Story Studio builds on excellent open-source and platform projects. Their licences and notices
-are summarised in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Pi Story Studio builds on third-party and platform components. Their licences, copyright notices
+and full upstream licence texts are provided in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 - [Pi agent harness](https://github.com/earendil-works/pi) ([pi.dev](https://pi.dev)) — the agent
   runtime and documented RPC protocol used for AI authoring. Pi is installed separately.
@@ -267,8 +271,17 @@ affiliation, endorsement or official sponsorship.
 
 ## License
 
-A licence for the original Pi Story Studio application has **not yet been selected**. The
-repository owner must choose a licence (or explicit source-available terms) before public
-distribution; absent a licence, all rights in the original application are reserved. Third-party
-components remain under their own licences as listed in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Pi Story Studio is proprietary freeware, available free of charge for personal and commercial use. The application is distributed in binary form. See LICENSE.txt and THIRD_PARTY_NOTICES.md for details.
+
+The original Pi Story Studio application is proprietary, closed-source freeware licensed under
+the **Pi Story Studio Freeware License — Version 1.0**; it is not open-source software. The full
+terms are in [LICENSE.txt](LICENSE.txt). In summary, the license permits free personal,
+educational, professional and commercial use, installation on multiple computers, personal
+backup copies, and commercial publication of manuscripts created with the application without
+royalties. Pi Story Studio claims no ownership of user manuscripts or generated content. Resale,
+redistribution of the application itself, and distribution of modified or rebranded versions are
+prohibited without permission, subject to mandatory statutory rights.
+
+Bundled and separately installed third-party components remain under their own licences and are
+not governed by the Pi Story Studio Freeware License. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full component notices and licence texts.
